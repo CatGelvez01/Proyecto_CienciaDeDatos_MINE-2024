@@ -1,0 +1,18 @@
+== RESUMEN GENERAL ==
+Filas: 295
+Columnas: 54
+
+== TIPOS DE DATOS (conteo) ==
+  float64: 37
+  int64: 14
+  string: 3
+
+== MÉTRICA PRINCIPAL ==
+TOTAL SENTIDO 1 Y 2 CON EXCENTOS
+
+== NOTAS ==
+- 'Extraido' se trata como texto.
+- La métrica principal prefiere 'TOTAL SENTIDO 1 Y 2 CON EXCENTOS'; si no existe usa S1+S2.
+- Gráficas robustas a NaN (se reemplazan por 0 en barras/pie si aplica).
+- Meses en orden Ene–Dic; 'Setiembre' → 'Septiembre'. Etiquetas del eje X rotadas.
+- Revisa 'DEBUG_metric_candidates_v2.csv' para ver cómo se eligió la métrica principal.
