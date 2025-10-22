@@ -3,7 +3,7 @@
 Este repositorio/documentación describe el flujo para **consolidar** los datos de **peajes** desde múltiples archivos Excel y realizar un **Análisis Exploratorio de Datos (EDA)** con versiones que separan **Sentido 1 (S1)** y **Sentido 2 (S2)**, y una columna de texto **`Extraido`**.
 
 > Lenguaje: Python 3.10+ · Sistema de archivos de ejemplo en Windows (OneDrive).  
-> Librerías: `pandas`, `openpyxl`, `xlrd`, `matplotlib`, `numpy`, (opcional) `jupyter`.
+> Librerías: `pandas`, `openpyxl`, `xlrd`, `matplotlib`, `numpy` y `jupyter`.
 
 ---
 
