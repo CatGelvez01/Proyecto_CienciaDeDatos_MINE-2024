@@ -65,30 +65,7 @@ python consolidar_total_54cols.py
 
 ---
 
-## 4) EDA (v2) — Script: `eda_consolidado_peajes_v2.py`
-
-### Funciones principales
-- Trata `Peaje`, `Mes` y `Extraido` como **texto**.
-- Convierte el resto a **numérico** (usando `errors="coerce"`).
-- Selección **robusta** de **métrica principal** (para gráficos/agrupaciones):
-  1. `TOTAL SENTIDO 1 Y 2 CON EXCENTOS` (si existe).
-  2. Suma de `TOTAL CON EXCENTOS (S1)` + `TOTAL CON EXCENTOS (S2)`.
-  3. En su defecto, la **mejor** columna que contenga `TOTAL` por **mayor suma**.
-- **Gráficas**:
-  - Top 10 peajes (barras **horizontales**).
-  - Totales por mes (barras **verticales** con etiquetas **rotadas** a 60°).
-  - Pie por distribución de meses (Ene–Dic).
-  - Histograma de la métrica principal.
-  - (Extra) Barras apiladas **S1 vs S2** por mes (si existen ambas columnas).
-  - Boxplot con datos relevantes.
-- **Salidas** (en `Temporal`):
-  - Tablas: `col_summary_v2.csv`, `desc_num_v2.csv`, `DEBUG_metric_candidates_v2.csv`.
-  - Imágenes: `top10_peajes_v2.png`, `totales_por_mes_v2.png`, `pie_meses_v2.png`, `hist_total_v2.png`, `s1_vs_s2_por_mes_v2.png`.
-  - Resumen: `EDA_Resumen_v2.txt`.
-
----
-
-## 5) EDA interactivo — Notebook: `EDA_consolidado_peajes_v2.ipynb`
+## 4) EDA interactivo — Notebook: `EDA_consolidado_peajes_v2.ipynb`
 
 - Notebook con celdas para **ejecutar por partes**: configuración, utilidades, carga, limpieza, selección de métrica, resúmenes y gráficos.  
 - Permite **ajustar parámetros** (p. ej., ángulo de rotación de etiquetas, rutas de salida) y **ver gráficos inline**.
@@ -101,7 +78,7 @@ jupyter notebook EDA_consolidado_peajes_v2.ipynb
 
 ---
 
-## 6) Personalización aplicada
+## 5) Personalización aplicada
 
 - **Rotación de etiquetas (meses)**: en las funciones de barra se usa `rotation=60` por defecto; cambia a `45/70` según legibilidad.
 - **Métrica principal fija**: si deseas **forzar** una métrica (p. ej., `TOTAL EXENTOS LEY 787.`), puedes saltarte la lógica y elegir esa columna directamente.
@@ -110,7 +87,7 @@ jupyter notebook EDA_consolidado_peajes_v2.ipynb
 
 ---
 
-## 7) Solución de problemas (FAQ)
+## 6) Solución de problemas (FAQ)
 
 **Q1. “ValueError: cannot convert float NaN to integer”**  
 A: Se origina al graficar listas con `NaN`. En los scripts los `NaN` se convierten a **0** para las barras y se **filtran** en el pie. Si persiste, revisa que la métrica elegida no quede **vacía** en todas las filas.
@@ -126,7 +103,7 @@ A: Edita las variables `CSV_DIR`, `CSV_NAME` y `OUT_DIR` en el script/notebook.
 
 ---
 
-## 8) Quickstart
+## 7) Quickstart
 
 1. **Consolidar**:
    ```bash
@@ -139,14 +116,14 @@ A: Edita las variables `CSV_DIR`, `CSV_NAME` y `OUT_DIR` en el script/notebook.
 
 ---
 
-## 9) Archivos de referencia (en esta sesión)
+## 8) Archivos de referencia (en esta sesión)
 
 - Notebook: **EDA_consolidado_peajes_v2.ipynb**.
 - Este README.
 
 ---
 
-## 10) Créditos
+## 9) Créditos
 
 Proyecto para la clase de **Ciencia de Datos** — Universidad de los Andes.  
 Automatización de consolidación y EDA de **peajes** (UTPN) con Python.
