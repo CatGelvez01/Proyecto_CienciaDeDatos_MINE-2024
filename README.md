@@ -1,4 +1,4 @@
-# Entrega 1. : Analisis exploratorio y EDA de Peajes
+# Entrega 1: Analisis exploratorio y EDA de Peajes
 
 Este repositorio/documentación describe el flujo para **consolidar** los datos de **peajes** desde múltiples archivos Excel y realizar un **Análisis Exploratorio de Datos (EDA)** con versiones que separan **Sentido 1 (S1)** y **Sentido 2 (S2)**, y una columna de texto **`Extraido`**.
 
