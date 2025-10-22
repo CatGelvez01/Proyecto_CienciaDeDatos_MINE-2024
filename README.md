@@ -7,13 +7,12 @@ Este repositorio/documentación describe el flujo para **consolidar** los datos 
 
 ---
 
-## 1) Requisitos
-
-```bash
-pip install pandas openpyxl xlrd matplotlib numpy
-# Opcional para ejecutar notebooks:
-pip install jupyter
-```
+## 1) Preambulo 
+El paso a paso que se espera el usuario ejecute es el siguiente:
+- Se debe clonar el repositorio.
+- Se debe descargar la base de datos (enlace en el archivo LinkDB)
+- Se debe ejecutar el archivo consolidar_total54cols.py
+- Se ejecutra posteriormente el archivo EDA_consolidado_peajesV2-ipynb
 
 ---
 
@@ -25,7 +24,7 @@ pip install jupyter
   ```
 - **Salida** (consolidados/figuras/tablas):
   ```
-  C:\Users\Alejandro\OneDrive - Universidad de los Andes\10. Asistente_202520\Datos\Proyecto\Entrega1\Temporal\
+  C:\Users\Alejandro\OneDrive - Universidad de los Andes\10. Asistente_202520\Datos\Proyecto\Entrega1\Temporal2025\
   ```
 
 Ajusta las rutas en los scripts según tu entorno.
@@ -81,16 +80,11 @@ python consolidar_total_54cols.py
   - Pie por distribución de meses (Ene–Dic).
   - Histograma de la métrica principal.
   - (Extra) Barras apiladas **S1 vs S2** por mes (si existen ambas columnas).
+  - Boxplot con datos relevantes.
 - **Salidas** (en `Temporal`):
   - Tablas: `col_summary_v2.csv`, `desc_num_v2.csv`, `DEBUG_metric_candidates_v2.csv`.
   - Imágenes: `top10_peajes_v2.png`, `totales_por_mes_v2.png`, `pie_meses_v2.png`, `hist_total_v2.png`, `s1_vs_s2_por_mes_v2.png`.
   - Resumen: `EDA_Resumen_v2.txt`.
-
-### Ejecución
-
-```bash
-python eda_consolidado_peajes_v2.py
-```
 
 ---
 
@@ -107,7 +101,7 @@ jupyter notebook EDA_consolidado_peajes_v2.ipynb
 
 ---
 
-## 6) Parámetros y personalización
+## 6) Personalización aplicada
 
 - **Rotación de etiquetas (meses)**: en las funciones de barra se usa `rotation=60` por defecto; cambia a `45/70` según legibilidad.
 - **Métrica principal fija**: si deseas **forzar** una métrica (p. ej., `TOTAL EXENTOS LEY 787.`), puedes saltarte la lógica y elegir esa columna directamente.
@@ -138,11 +132,7 @@ A: Edita las variables `CSV_DIR`, `CSV_NAME` y `OUT_DIR` en el script/notebook.
    ```bash
    python consolidar_total_54cols.py
    ```
-2. **EDA (script)**:
-   ```bash
-   python eda_consolidado_peajes_v2.py
-   ```
-3. **EDA (notebook)**:
+2. **EDA (notebook)**:
    ```bash
    jupyter notebook EDA_consolidado_peajes_v2.ipynb
    ```
@@ -151,7 +141,7 @@ A: Edita las variables `CSV_DIR`, `CSV_NAME` y `OUT_DIR` en el script/notebook.
 
 ## 9) Archivos de referencia (en esta sesión)
 
-- Notebook: **EDA_consolidado_peajes_v2.ipynb** (descarga en el chat).
+- Notebook: **EDA_consolidado_peajes_v2.ipynb**.
 - Este README.
 
 ---
